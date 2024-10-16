@@ -1,5 +1,5 @@
 # Hito 0: Plan de Proyecto
-### Fecha de entrega: 17 de octubre (primera o segunda semana de noviembre).
+### Fecha de entrega: 17 de octubre.
 ### Contenido:
 * Roadmap inicial del proyecto.
 * Asignación de roles del equipo.
@@ -7,7 +7,7 @@
 * Planificación de las iteraciones o sprints.
 
 # Hito 1: Configuración y requisitos
-### Fecha de entrega: Aproximadamente 2-3 semanas después del Hito 0 
+### Fecha de entrega: Aproximadamente 2-3 semanas después del Hito 0.
 ### Contenido:
 * Preparación del entorno: Configuración de herramientas como GitHub, Maven, IDEs (IntelliJ o Eclipse), y repositorio en la nube.
 * Análisis de requisitos: Identificación de las principales características funcionales y no funcionales del sistema.
@@ -16,7 +16,7 @@
 * Documentación: Descripción inicial de los requisitos y mockups en la wiki de GitHub.
 
 # Hito 2: Diseño y primeras implementaciones
-### Fecha de entrega: Aproximadamente 2-3 semanas después del Hito 1 (finales de noviembre).
+### Fecha de entrega: Aproximadamente 2-3 semanas después del Hito 1.
 ### Contenido:
 * Diseño de arquitectura: Definición de la arquitectura general del sistema (back-end con Spring, Vaadin, bases de datos, etc.).
 * Desarrollo inicial: Implementación de las primeras funcionalidades básicas (por ejemplo, login, registro de usuarios, etc.).
@@ -25,7 +25,7 @@
 * Actualización de la documentación con el diseño de la arquitectura y funcionalidades desarrolladas.
 
 # Hito 3: Implementación avanzada y pruebas
-### Fecha de entrega: Aproximadamente 2-3 semanas después del Hito 2 (mediados de diciembre).
+### Fecha de entrega: Aproximadamente 2-3 semanas después del Hito 2.
 ### Contenido:
 * Funcionalidades avanzadas: Desarrollo de características más complejas del sistema (ej. gestión de proyectos TI, notificaciones, etc.).
 * Pruebas de integración: Pruebas que validen el correcto funcionamiento de los diferentes componentes desarrollados.
