@@ -7,4 +7,6 @@ Este diagrama describe los contenedores dentro del Sistema Web de Gestión de Pr
 
 # Diagrama de componentes C4
 ## Diagrama de Componentes de la Aplicación Web
+Este diagrama representa los componentes internos del Sistema Web de Gestión de Proyectos TI en la Universidad de Cádiz. Muestra los distintos módulos y su interacción para gestionar proyectos, notificaciones y consultas públicas.
 ## Diagrama de Componentes de la API REST
+Este diagrama muestra los componentes internos de la API REST que maneja las interacciones con la base de datos y expone servicios para la aplicación web. Incluye los controladores que gestionan proyectos y autenticación, así como el servicio que se comunica con la base de datos.
