@@ -12,3 +12,5 @@ Este diagrama representa los componentes internos del Sistema Web de Gestión de
 ## Diagrama de Componentes de la API REST
 Este diagrama muestra los componentes internos de la API REST que maneja las interacciones con la base de datos y expone servicios para la aplicación web. Incluye los controladores que gestionan proyectos y autenticación, así como el servicio que se comunica con la base de datos.
 ![](https://github.com/Alberto-1309/iw2024-2025-UCAWEB/blob/main/src/main/img/Diagrama%20de%20componentes%20API%20REST.png)
+
+# Diagrama de clases de UML
