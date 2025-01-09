@@ -16,17 +16,17 @@ Este diagrama muestra los componentes internos de la API REST que maneja las int
 # Diagrama de clases de UML
 Nuestro sistema posee 5 diagramas de clases UML, uno por cada clase (Usuario, Convocatoria, Ponderaciones, Proyecto y Recursos) y en cada uno de ellos se muestran las relaciones de las clases con sus repositorios, servicios y controladores.
 
-## Diagrama UML de la clase Usuario
+### Diagrama UML de la clase Usuario
 ![](https://github.com/Alberto-1309/iw2024-2025-UCAWEB/blob/main/src/main/img/UserUML)
 
-## Diagrama UML de la clase Convocatoria
+### Diagrama UML de la clase Convocatoria
 ![](https://github.com/Alberto-1309/iw2024-2025-UCAWEB/blob/main/src/main/img/ConvocatoriaUML.png)
 
-## Diagrama UML de la clase Ponderaciones
+### Diagrama UML de la clase Ponderaciones
 ![](https://github.com/Alberto-1309/iw2024-2025-UCAWEB/blob/main/src/main/img/PonderacionesUML.png)
 
-## Diagrama UML de la clase Proyecto
+### Diagrama UML de la clase Proyecto
 ![](https://github.com/Alberto-1309/iw2024-2025-UCAWEB/blob/main/src/main/img/ProyectoUML.png)
 
-## Diagrama UML de la clase Recursos
+### Diagrama UML de la clase Recursos
 ![](https://github.com/Alberto-1309/iw2024-2025-UCAWEB/blob/main/src/main/img/RecursosUML.png)
