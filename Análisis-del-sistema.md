@@ -1,37 +1,25 @@
 # Diagrama de casos de uso
 ## Descripción
 
-#### **Front Office**
+### **Front Office**
 
-1. **Ofrecer web de bienvenida**
-
-   **Descripción**: El sistema proporciona una página web de bienvenida donde los usuarios pueden acceder a la plataforma. Esta página servirá como punto de entrada y dará una visión general de la cartera de proyectos de TI en la Universidad de Cádiz.
-
-   **Actores Involucrados**: Usuario general, Interesados.
-
-   **Flujo Principal**:
-   - El usuario ingresa a la página de inicio.
-   - La página muestra un mensaje de bienvenida y opciones para visualizar los proyectos actuales y otras funcionalidades.
-
----
-
-2. **Visualizar proyectos de la cartera del año en curso**
+1. **Mostrar Proyecto**
 
    **Descripción**: Los usuarios pueden consultar la lista de proyectos tecnológicos en curso para el año en curso en la Universidad de Cádiz. 
 
-   **Actores Involucrados**: Usuario general, Interesados.
+   **Actores Involucrados**: Usuario.
 
    **Flujo Principal**:
-   - El usuario selecciona la opción de ver proyectos del año en curso.
-   - El sistema muestra la lista de proyectos disponibles, incluyendo su estado, avance, y otras características relevantes.
+   - El usuario selecciona la opción de explorar proyectos.
+   - El sistema muestra la lista de proyectos disponibles, incluyendo su estado, título, y otras características relevantes.
 
 ---
 
-3. **Solicitar proyecto**
+2. **Solicitar Proyecto**
 
    **Descripción**: Permite a los usuarios interesados solicitar un proyecto tecnológico para su desarrollo en la universidad.
 
-   **Actores Involucrados**: Usuario registrado.
+   **Actores Involucrados**: Usuario.
 
    **Flujo Principal**:
    - El usuario selecciona la opción de solicitar un proyecto.
@@ -40,23 +28,23 @@
 
 ---
 
-4. **Avalar proyecto**
+3. **Avalar proyecto**
 
-   **Descripción**: Los promotores o responsables pueden avalar un proyecto, confirmando su apoyo y recomendación para su continuación.
+   **Descripción**: Los promotores pueden avalar un proyecto, confirmando su apoyo y recomendación para su continuación.
 
-   **Actores Involucrados**: Promotor, responsable del proyecto.
+   **Actores Involucrados**: Promotor.
 
    **Flujo Principal**:
    - El promotor selecciona el proyecto a avalar.
-   - El sistema registra el aval y notifica a los interesados y responsables.
+   - El sistema registra el aval y notifica.
 
 ---
 
-5. **Ver mis proyectos**
+4. **Ver mis proyectos**
 
    **Descripción**: Los usuarios pueden ver los proyectos que han solicitado o en los que están involucrados.
 
-   **Actores Involucrados**: Usuario registrado.
+   **Actores Involucrados**: Usuario.
 
    **Flujo Principal**:
    - El usuario accede a la sección “Mis proyectos”.
@@ -64,7 +52,7 @@
 
 ---
 
-6. **Registrar usuario (en dos fases y con fortaleza de contraseñas)**
+5. **Registrar usuario**
 
    **Descripción**: Los nuevos usuarios pueden registrarse en la plataforma en dos fases, garantizando que las contraseñas sean seguras.
 
@@ -77,11 +65,11 @@
 
 ---
 
-7. **Consultar y modificar datos personales**
+6. **Consultar y modificar datos personales**
 
    **Descripción**: Los usuarios pueden consultar y modificar sus datos personales en cualquier momento.
 
-   **Actores Involucrados**: Usuario registrado.
+   **Actores Involucrados**: Usuario.
 
    **Flujo Principal**:
    - El usuario selecciona la opción para consultar sus datos personales.
@@ -90,20 +78,20 @@
 
 ---
 
-8. **Eliminar datos personales**
+7. **Eliminar datos personales**
 
    **Descripción**: Los usuarios pueden eliminar sus datos personales de la plataforma si lo desean.
 
-   **Actores Involucrados**: Usuario registrado.
+   **Actores Involucrados**: Usuario.
 
    **Flujo Principal**:
    - El usuario selecciona la opción de eliminar sus datos personales.
    - El sistema solicita confirmación antes de proceder a la eliminación.
-   - Los datos son eliminados de la base de datos del sistema.
+   - Los datos: imagen, nombre y correo, son eliminados de la base de datos del sistema.
 
 ---
 
-#### **Back Office**
+### **Back Office**
 
 1. **Gestionar usuarios**
 
@@ -119,18 +107,18 @@
 
 2. **Gestionar convocatorias**
 
-   **Descripción**: El administrador puede gestionar las convocatorias para nuevos proyectos, incluyendo la apertura y cierre de plazos.
+   **Descripción**: El administrador puede gestionar las convocatorias para nuevos proyectos.
 
    **Actores Involucrados**: Administrador.
 
    **Flujo Principal**:
    - El administrador accede a la sección de convocatorias.
-   - Puede crear nuevas convocatorias, configurar fechas y condiciones de cierre.
-   - Los usuarios interesados pueden acceder a las convocatorias activas.
+   - Puede crear una convocatorias y configurar sus datos.
+   - Los usuarios interesados pueden solicitar proyectos en dicha convocatoria.
 
 ---
 
-3. **Gestionar proyectos (priorización, estado, avance y otros datos)**
+3. **Gestionar proyectos**
 
    **Descripción**: Los administradores pueden gestionar los proyectos, incluyendo su priorización, seguimiento del estado y avance.
 
@@ -139,7 +127,7 @@
    **Flujo Principal**:
    - El administrador revisa los proyectos actuales.
    - Se pueden modificar los estados de los proyectos, su avance y se realiza la priorización.
-   - Se notifica a los interesados sobre los cambios.
+   - Se notifica a los usuarios sobre los cambios.
 
 ---
 
@@ -175,13 +163,25 @@
 
    **Flujo Principal**:
    - La Oficina Técnica revisa los proyectos y evalúa los recursos necesarios.
-   - Se realiza una estimación de los recursos y se proporciona al administrador para su revisión y ajuste.
+   - Se realiza una estimación de los recursos.
+
+---
+
+7. **Gestionar Ponderaciones**
+
+   **Descripción**: El CIO puede estima las ponderaciones según convenga.
+
+   **Actores Involucrados**: CIO.
+
+   **Flujo Principal**:
+   - El CIO entra en la vista "Editar Ponderaciones".
+   - Cambia las ponderaciones según vea.
 
 ---
 
 ### **Actores**
 
-- **Usuarios Generales**: Interesados que desean visualizar proyectos, solicitar y avalar proyectos.
+- **Usuarios**: Personas que desean visualizar proyectos y solicitar.
 - **Promotores**: Responsables de avalar proyectos.
 - **Administrador**: Gestión general del sistema, manejo de usuarios, convocatorias y proyectos.
 - **CIO**: Responsable de la evaluación estratégica y priorización de proyectos.
