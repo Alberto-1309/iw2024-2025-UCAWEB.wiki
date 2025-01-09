@@ -26,3 +26,18 @@ análisis generará una evaluación del Quality Gate.
      * Cobertura de Pruebas: Aún se requieren pasos adicionales para configurar SonarQube Cloud y analizar la cobertura de las pruebas.
      * Duplicaciones: El código tiene un 5.5% de duplicaciones sin condiciones establecidas, dentro de un total de 6.7k líneas de código.
      * Puntos Críticos de Seguridad (Security Hotspots): Se han identificado 5 puntos de seguridad que deben ser revisados.
+
+# Lighthouse
+![image](https://github.com/user-attachments/assets/813cb458-e1c2-40d7-8f52-30608a784e41)
+## Desempeño
+- Puntuación: 53
+- El tiempo de carga (LCP) es alto (13.4 segundos), lo que afecta la experiencia del usuario,hay varios problemas, como la falta de compresión de texto, el uso de JavaScript no optimizado y la presencia de recursos de bloqueo de renderizado.
+## Accesibilidad
+- Puntuación: 92
+- Algunos elementos como botones y enlaces carecen de nombres accesibles, lo que puede dificultar la navegación para usuarios con discapacidades.
+## Mejores Prácticas
+- Puntuación: 78
+- Se identificaron problemas como el uso de API obsoletas y errores en la consola del navegador, que podrían afectar la estabilidad y la confianza del sitio.
+## SEO
+- Puntuación: 75
+- Archivos incorrectos que podrían dificultar el rastreo e indexación por parte de los motores de búsqueda. Se identificaron áreas de mejora.
