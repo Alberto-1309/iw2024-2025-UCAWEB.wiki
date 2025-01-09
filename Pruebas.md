@@ -5,6 +5,7 @@
 Lines of Code (Líneas de Código): El proyecto contiene 5.3k líneas de código.
 Quality Gate: La calidad del código será evaluada con los estándares de "Sonar Way", pero el análisis no se ha computado aún. El próximo análisis generará una evaluación del Quality Gate.
 Problemas Abiertos:
+
 Seguridad: 2 problemas abiertos.
 Confiabilidad: 8 problemas abiertos.
 Mantenibilidad: 118 problemas abiertos.
@@ -19,6 +20,7 @@ Quality Gate: El código ha pasado el análisis según los estándares de "Sonar
 Fecha del último análisis: El análisis más reciente se completó hace 1 minuto.
 Nuevo código: El código nuevo también está siendo evaluado bajo los mismos criterios.
 Problemas Abiertos:
+
 Seguridad: 2 problemas abiertos relacionados con la seguridad.
 Confiabilidad: 8 problemas abiertos en términos de confiabilidad.
 Mantenibilidad: 118 problemas abiertos que afectan la mantenibilidad del código.
