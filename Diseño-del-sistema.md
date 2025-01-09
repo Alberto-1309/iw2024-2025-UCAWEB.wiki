@@ -23,7 +23,7 @@ Nuestro sistema posee 5 diagramas de clases UML, uno por cada clase (Usuario, Co
 ![](https://github.com/Alberto-1309/iw2024-2025-UCAWEB/blob/main/src/main/img/ConvocatoriaUML.png)
 
 ## Diagrama UML de la clase Ponderaciones
-https://github.com/Alberto-1309/iw2024-2025-UCAWEB/blob/main/src/main/img/PonderacionesUML.png
+![](https://github.com/Alberto-1309/iw2024-2025-UCAWEB/blob/main/src/main/img/PonderacionesUML.png)
 
 ## Diagrama UML de la clase Proyecto
 ![](https://github.com/Alberto-1309/iw2024-2025-UCAWEB/blob/main/src/main/img/ProyectoUML.png)
