@@ -4,4 +4,4 @@
 [Enlace Figma](https://www.figma.com/proto/YBty5EPg38ViuUh6LIH26J/UCAWEB?node-id=2-334&p=f&t=i4aB0JYX1Ni6Z2we-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=13%3A65)
 
 ![image](https://github.com/user-attachments/assets/b2f2e6e2-3649-4a39-b0f8-ea66be96e511)
-![image](https://github.com/user-attachments/assets/e2552648-a80e-48f4-be58-9a82422f10ea)
+![image](https://github.com/user-attachments/assets/2dfa2da8-649a-4b2b-9f0f-0ec3247a0b0d)
