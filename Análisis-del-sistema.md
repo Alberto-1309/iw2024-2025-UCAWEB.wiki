@@ -1,6 +1,194 @@
 # Diagrama de casos de uso
 ## Descripción
 
+#### **Front Office**
+
+1. **Ofrecer web de bienvenida**
+
+   **Descripción**: El sistema proporciona una página web de bienvenida donde los usuarios pueden acceder a la plataforma. Esta página servirá como punto de entrada y dará una visión general de la cartera de proyectos de TI en la Universidad de Cádiz.
+
+   **Actores Involucrados**: Usuario general, Interesados.
+
+   **Flujo Principal**:
+   - El usuario ingresa a la página de inicio.
+   - La página muestra un mensaje de bienvenida y opciones para visualizar los proyectos actuales y otras funcionalidades.
+
+---
+
+2. **Visualizar proyectos de la cartera del año en curso**
+
+   **Descripción**: Los usuarios pueden consultar la lista de proyectos tecnológicos en curso para el año en curso en la Universidad de Cádiz. 
+
+   **Actores Involucrados**: Usuario general, Interesados.
+
+   **Flujo Principal**:
+   - El usuario selecciona la opción de ver proyectos del año en curso.
+   - El sistema muestra la lista de proyectos disponibles, incluyendo su estado, avance, y otras características relevantes.
+
+---
+
+3. **Solicitar proyecto**
+
+   **Descripción**: Permite a los usuarios interesados solicitar un proyecto tecnológico para su desarrollo en la universidad.
+
+   **Actores Involucrados**: Usuario registrado.
+
+   **Flujo Principal**:
+   - El usuario selecciona la opción de solicitar un proyecto.
+   - El sistema permite ingresar la descripción del proyecto y los objetivos esperados.
+   - La solicitud es enviada para ser procesada.
+
+---
+
+4. **Avalar proyecto**
+
+   **Descripción**: Los promotores o responsables pueden avalar un proyecto, confirmando su apoyo y recomendación para su continuación.
+
+   **Actores Involucrados**: Promotor, responsable del proyecto.
+
+   **Flujo Principal**:
+   - El promotor selecciona el proyecto a avalar.
+   - El sistema registra el aval y notifica a los interesados y responsables.
+
+---
+
+5. **Ver mis proyectos**
+
+   **Descripción**: Los usuarios pueden ver los proyectos que han solicitado o en los que están involucrados.
+
+   **Actores Involucrados**: Usuario registrado.
+
+   **Flujo Principal**:
+   - El usuario accede a la sección “Mis proyectos”.
+   - El sistema muestra la lista de proyectos relacionados con el usuario.
+
+---
+
+6. **Registrar usuario (en dos fases y con fortaleza de contraseñas)**
+
+   **Descripción**: Los nuevos usuarios pueden registrarse en la plataforma en dos fases, garantizando que las contraseñas sean seguras.
+
+   **Actores Involucrados**: Usuario nuevo.
+
+   **Flujo Principal**:
+   - El usuario ingresa su información personal en la primera fase.
+   - El sistema verifica la fortaleza de la contraseña.
+   - En la segunda fase, se confirman los datos y se finaliza el registro.
+
+---
+
+7. **Consultar y modificar datos personales**
+
+   **Descripción**: Los usuarios pueden consultar y modificar sus datos personales en cualquier momento.
+
+   **Actores Involucrados**: Usuario registrado.
+
+   **Flujo Principal**:
+   - El usuario selecciona la opción para consultar sus datos personales.
+   - El sistema muestra los datos registrados.
+   - El usuario puede modificar los datos y guardarlos.
+
+---
+
+8. **Eliminar datos personales**
+
+   **Descripción**: Los usuarios pueden eliminar sus datos personales de la plataforma si lo desean.
+
+   **Actores Involucrados**: Usuario registrado.
+
+   **Flujo Principal**:
+   - El usuario selecciona la opción de eliminar sus datos personales.
+   - El sistema solicita confirmación antes de proceder a la eliminación.
+   - Los datos son eliminados de la base de datos del sistema.
+
+---
+
+#### **Back Office**
+
+1. **Gestionar usuarios**
+
+   **Descripción**: El administrador puede gestionar los usuarios del sistema, incluyendo la creación, eliminación, o modificación de cuentas.
+
+   **Actores Involucrados**: Administrador.
+
+   **Flujo Principal**:
+   - El administrador accede a la lista de usuarios.
+   - El administrador puede crear, eliminar o modificar usuarios según sea necesario.
+
+---
+
+2. **Gestionar convocatorias**
+
+   **Descripción**: El administrador puede gestionar las convocatorias para nuevos proyectos, incluyendo la apertura y cierre de plazos.
+
+   **Actores Involucrados**: Administrador.
+
+   **Flujo Principal**:
+   - El administrador accede a la sección de convocatorias.
+   - Puede crear nuevas convocatorias, configurar fechas y condiciones de cierre.
+   - Los usuarios interesados pueden acceder a las convocatorias activas.
+
+---
+
+3. **Gestionar proyectos (priorización, estado, avance y otros datos)**
+
+   **Descripción**: Los administradores pueden gestionar los proyectos, incluyendo su priorización, seguimiento del estado y avance.
+
+   **Actores Involucrados**: Administrador, CIO, Oficina Técnica de Proyectos.
+
+   **Flujo Principal**:
+   - El administrador revisa los proyectos actuales.
+   - Se pueden modificar los estados de los proyectos, su avance y se realiza la priorización.
+   - Se notifica a los interesados sobre los cambios.
+
+---
+
+4. **Evaluar estratégicamente los proyectos**
+
+   **Descripción**: El CIO evalúa los proyectos en base a su alineamiento estratégico con los objetivos de la universidad.
+
+   **Actores Involucrados**: CIO.
+
+   **Flujo Principal**:
+   - El CIO evalúa cada proyecto en relación con la estrategia de la universidad.
+   - Los proyectos son priorizados en base a su alineación estratégica.
+
+---
+
+5. **Valorar técnicamente los proyectos**
+
+   **Descripción**: La Oficina Técnica de Proyectos evalúa la idoneidad técnica de las propuestas presentadas.
+
+   **Actores Involucrados**: Oficina Técnica de Proyectos.
+
+   **Flujo Principal**:
+   - Los técnicos valoran cada proyecto según criterios técnicos.
+   - Se proporciona una calificación técnica para cada proyecto.
+
+---
+
+6. **Estimar recursos necesarios para los proyectos**
+
+   **Descripción**: La Oficina Técnica de Proyectos estima los recursos necesarios (humanos y materiales) para llevar a cabo los proyectos.
+
+   **Actores Involucrados**: Oficina Técnica de Proyectos.
+
+   **Flujo Principal**:
+   - La Oficina Técnica revisa los proyectos y evalúa los recursos necesarios.
+   - Se realiza una estimación de los recursos y se proporciona al administrador para su revisión y ajuste.
+
+---
+
+### **Actores**
+
+- **Usuarios Generales**: Interesados que desean visualizar proyectos, solicitar y avalar proyectos.
+- **Promotores**: Responsables de avalar proyectos.
+- **Administrador**: Gestión general del sistema, manejo de usuarios, convocatorias y proyectos.
+- **CIO**: Responsable de la evaluación estratégica y priorización de proyectos.
+- **Oficina Técnica de Proyectos**: Encargados de la evaluación técnica y estimación de recursos.
+
+---
+
 ![Iw](https://github.com/user-attachments/assets/40cd0ef1-771c-41f9-86b1-17751baca1e4)
 
 
