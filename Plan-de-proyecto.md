@@ -3,6 +3,13 @@
 - Javier Rábago Montero: Product Owner, Arquitecto software, Analista, Programador, Tester, Administrador de sistemas. 
 - Jesús Alberto Mellado Montes: Arquitecto software, Diseñador de interfaz de usuario, Programador, Tester, Administrador de sistemas.
 
+# Reuniones
+Las reuniones del equipo se llevarán a cabo a través de la plataforma Discord. Se ha acordado realizar una llamada semanal para:
+
+- Revisar el progreso de las tareas asignadas.
+- Coordinar las siguientes actividades.
+- Resolver dudas y problemas.
+
 # Herramientas a utilizar:
 - Eclipse
 - GitHub
