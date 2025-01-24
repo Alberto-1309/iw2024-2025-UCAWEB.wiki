@@ -11,7 +11,7 @@
 - Vaadin 24
 - Figma
 - PlantUML
-- 
+- Mermaid
 # Definición del Done
 ## 1. Cumple los requisitos funcionales
 La tarea debe cumplir con los requisitos especificados en la documentación de los Diagramas de casos de uso.
